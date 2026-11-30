@@ -388,6 +388,22 @@
             require-prior-idle-ms = <COMBO_IDLE>;
             layers = <0 1 2>;
         };
+
+        combo_left_mouse_click {
+            bindings = <&mkp MB1>;
+            key-positions = <19 31>;
+            timeout-ms = <COMBO_TERM>;
+            require-prior-idle-ms = <COMBO_IDLE>;
+            layers = <0 1 2>;
+        };
+
+        combo_right_mouse_click {
+            bindings = <&mkp MB2>;
+            key-positions = <20 32>;
+            timeout-ms = <COMBO_TERM>;
+            require-prior-idle-ms = <COMBO_IDLE>;
+            layers = <0 1 2>;
+        };
     };
 
     /* -------------------------------------------------------- */
