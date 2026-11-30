@@ -393,3 +393,9 @@ combos:
 - p: [18, 22]
   k: {t: Nav Mirror, h: toggle}
   l: [Base, Mirror, NumPad]
+- p: [19, 31]
+  k: '&mkp MB1'
+  l: [Base, Mirror, NumPad]
+- p: [20, 32]
+  k: '&mkp MB2'
+  l: [Base, Mirror, NumPad]
